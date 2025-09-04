@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Website - Miguel Perez</title>
+<style>
+  /* Reset */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body, html { height: 100%; font-family: 'Poppins', Arial, sans-serif; background: #fff; color: #333; }
+
+  /* Header / Banner */
+  header {
+    height: 70px;
+    background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(101,56,255,0.2);
+  }
+  header img.logo {
+    height: 40px;
+    margin-right: 12px;
+    border-radius: 8px;
+  }
+  header .title {
+    font-weight: 700;
+    font-size: 24px;
+  }
+
+  /* Layout */
+  .container { display: flex; height: calc(100vh - 70px); }
+  nav {
+    width: 240px;
+    background: #f5f7fa;
+    box-shadow: 5px 0 15px rgba(101,56,255,0.1);
+    border-radius: 0 16px 16px 0;
+  }
+  nav a {
+    display: block;
+    color: #555;
+    padding: 18px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+    font-size: 16px;
+  }
+  nav a:hover, nav a.active {
+    background-color: #6a11cb;
+    color: white;
+    border-left: 4px solid #fff;
+    box-shadow: inset 4px 0 5px rgba(255,255,255,0.3);
+  }
+  main {
+    flex-grow: 1;
+    padding: 30px 40px;
+    background-color: #fafafa;
+    border-radius: 0 16px 16px 0;
+    box-shadow: inset 0 4px 10px rgba(101,56,255,0.05);
+    overflow-y: auto;
+  }
+
+  /* Sections */
+  section { display: none; }
+  section.active { display: block; }
+
+  /* Home */
+  section#home h1 {
+    font-weight: 700;
+    font-size: 36px;
+    margin-bottom: 20px;
+    letter-spacing: 1.2px;
+  }
+  section#home p { font-size: 18px; line-height: 1.5; margin-bottom: 20px; }
+
+  /* Resume */
+  section#resume h1 { font-size: 22px; margin: 0; }
+  section#resume h2 { font-size: 18px; border-bottom: 1px solid #333; margin-top: 20px; }
+  section#resume .header { display: flex; justify-content: space-between; align-items: center; }
+  section#resume .header img { width: 120px; border: 1px solid #333; padding: 2px; }
+  section#resume .bullet { margin-left: 20px; }
+  section#resume table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  section#resume td { padding: 4px; vertical-align: top; }
+
+  /* Schedule */
+  section#schedule h1 { font-weight: 700; font-size: 32px; margin-bottom: 25px; }
+  section#schedule table { width: 100%; border-collapse: separate; border-spacing: 0 8px; }
+  section#schedule thead { background: #6a11cb; color: #fff; font-weight: 600; font-size: 16px; }
+  section#schedule th, section#schedule td { padding: 14px 20px; text-align: center; }
+  section#schedule tbody tr { background: #f4f0fa; border-radius: 16px; box-shadow: 0 6px 10px rgba(101,56,255,0.1); }
+  section#schedule tbody tr td { border: none; }
+
+  /* Responsive */
+  @media(max-width:768px){
+    .container { flex-direction: column; height: auto; }
+    nav { width: 100%; display: flex; justify-content: space-around; box-shadow: none; border-radius: 0; }
+    nav a { padding: 15px 10px; font-size: 14px; border: none; border-radius: 8px 8px 0 0; }
+    main { border-radius: 0; min-height: 400px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Logo" class="logo" />
+  <div class="title">PORTAL</div>
+</header>
+
+<div class="container">
+  <nav>
+    <a href="#" class="active" data-target="home">Home</a>
+    <a href="#" data-target="resume">Resume</a>
+    <a href="#" data-target="schedule">Schedule</a>
+  </nav>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="active">
+      <h1>Welcome to My Website!</h1>
+      <p>Thank you for visiting my personal website.<br>
+         Here you will find information about me, my resume, and my class schedule.<br>
+         Explore the menu on the left to learn more.</p>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume">
+      <div class="header">
+        <div>
+          <h1>MIGUEL ASUNCION PEREZ</h1>
+          <p>800 Adorable St., San Antonio R. Palma<br>
+          Cavite City, 4100<br>
+          0827-355-9812<br>
+          <a href="mailto:miguel.asuncion2004@gmail.com">miguel.asuncion2004@gmail.com</a></p>
+        </div>
+        <div><img src="ID.jpg" alt="Profile Photo"></div>
+      </div>
+
+      <h2>Objective</h2>
+      <p>A highly organized and hard-working individual seeking an On-the-Job Training opportunity...</p>
+
+      <h2>Personal Information</h2>
+      <table>
+        <tr><td>Nickname</td><td>: Migz, Miggy</td></tr>
+        <tr><td>Age</td><td>: 20 years old</td></tr>
+        <tr><td>Gender</td><td>: Male</td></tr>
+        <tr><td>Date of Birth</td><td>: December 26, 2004</td></tr>
+        <tr><td>Place of Birth</td><td>: Cavite City</td></tr>
+        <tr><td>Civil Status</td><td>: Single</td></tr>
+        <tr><td>Citizenship</td><td>: Filipino</td></tr>
+        <tr><td>Religion</td><td>: Roman Catholic</td></tr>
+        <tr><td>Height</td><td>: 5’7”</td></tr>
+        <tr><td>Weight</td><td>: 65kgs</td></tr>
+      </table>
+
+      <h2>Trainings and Seminars Attended</h2>
+      <div class="bullet">
+        <p>➤ Tech-Talk Seminar – March 28, 2025</p>
+        <p>➤ Overview and Opportunities in the Philippine Game Development History – Feb 19, 2025</p>
+        <p>➤ Introduction to the Internship Platform – Feb 19, 2025</p>
+        <p>➤ Python Game Development using Pygame – Feb 20, 2025</p>
+      </div>
+
+      <h2>Honors / Awards</h2>
+      <div class="bullet">
+        <p>➤ Honors’ List STEM Senior High School 2020–2021</p>
+        <p>➤ High Honors’ List STEM Senior High School 2021–2022</p>
+        <p>➤ Dean’s Honor List BSCoE 2024–2025</p>
+      </div>
+
+      <h2>Skills</h2>
+      <div class="bullet">
+        <p>➤ Proficient in English and Tagalog</p>
+        <p>➤ Hardware & Components (ESP32, Arduino)</p>
+        <p>➤ Programming Languages (Java, 8086 Assembly, Arduino IDE)</p>
+        <p>➤ Hands-on Embedded Systems</p>
+        <p>➤ Quick Learner, Hard-working</p>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule">
+      <h1>Class Schedule - CPE4</h1>
+      <table>
+        <thead>
+          <tr>
+            <th>CODE</th><th>DESCRIPTIVE TITLE</th><th>SECTION</th><th>LEC</th><th>LAB</th><th>DAYS</th><th>TIME</th><th>ROOM</th><th>STUDENTS</th><th>FACULTY</th><th>MODALITY</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>CPE218</td><td>Computer Architecture</td><td>CPE4</td><td>3</td><td>3</td><td>M-T</td><td>8:00-9:30, 12:00-1:30</td><td>COELab</td><td>40</td><td>Manahan</td><td>F2F</td></tr>
+          <tr><td>CPE220</td><td>Computer Networks</td><td>CPE4</td><td>3</td><td>3</td><td>M-T</td><td>9:30-11:00, 3:00-4:30</td><td>COELab</td><td>40</td><td>Teneden</td><td>F2F</td></tr>
+          <tr><td>CPE302</td><td>Embedded Systems 2nd</td><td>CPE4</td><td>3</td><td>0</td><td>Th-F</td><td>10:30-12:00</td><td>SJ201</td><td>40</td><td>Lozada</td><td>F2F</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</div>
+
+<script>
+  const navLinks = document.querySelectorAll("nav a");
+  const sections = document.querySelectorAll("main section");
+
+  navLinks.forEach(link => {
+    link.addEventListener("click", e => {
+      e.preventDefault();
+      navLinks.forEach(l => l.classList.remove("active"));
+      link.classList.add("active");
+
+      sections.forEach(sec => sec.classList.remove("active"));
+      document.getElementById(link.dataset.target).classList.add("active");
+    });
+  });
+</script>
+
+</body>
+</html>
